@@ -1,4 +1,6 @@
-`gh-s` must be intended as a filter prompt returning the URL of the selection; as such, the best and most flexible way to execute commands with the results is to pipe it into and from stdin/stdout. Some most common use cases:
+`gh-s` must be intended as a filter prompt returning the URL of the selection; as such, the best and most flexible way to execute commands with the results is to pipe it into and from stdin/stdout. 
+
+Since `gh-s` returns a string as output, the easiest way to handle it is to serve to `xargs`: some most common use cases
 
 ```
 # fetch the README in your terminal
