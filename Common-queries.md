@@ -12,4 +12,8 @@ gh s -E -t gh-extension
 # most famours go or rust frameworks
 gh s -E -l go -l rust
 ```
+```
+# the hottest neovim plugin in lua
+gh s -E -t plugin -t nvim -l lua
+```
 ...do you know of more? Contribute!
