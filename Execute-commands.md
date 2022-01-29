@@ -19,4 +19,6 @@ gh s ripgrep -l rust -u BurntSushi | xargs -n1 gh issue list -s"all" -A @me -R
 gh s gh-s -u gennaro-tedesco | xargs -n1 gh repo clone
 ```
 
+<img alt="pipe_demo" src="https://user-images.githubusercontent.com/15387611/151677694-3fe82f8e-01c4-47bb-a1c2-3640b999f434.gif">
+
 ...do you know of more? Contribute! 
