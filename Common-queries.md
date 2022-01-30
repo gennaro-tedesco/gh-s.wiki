@@ -22,6 +22,9 @@ gh s -E -t plugin -t nvim -l lua
 ```
 ```
 # all of tpope plugins
-gh s -E -u tpope
+gh s -E -u tpope -l vim -l lua
+
+# set the alias
+gh alias set thepope 's -E -u tpope -l vim -l lua'
 ```
 ...do you know of more 🤔? Contribute!
