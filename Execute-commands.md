@@ -25,4 +25,4 @@ gh s -E -t gh-extension | xargs -n1 gh extension install
 
 <img alt="pipe_demo" src="https://user-images.githubusercontent.com/15387611/151677694-3fe82f8e-01c4-47bb-a1c2-3640b999f434.gif">
 
-...do you know of more? Contribute! 
+...do you know of more 🤔? Contribute! 
