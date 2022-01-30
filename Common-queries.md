@@ -24,4 +24,4 @@ gh s -E -t plugin -t nvim -l lua
 # all of tpope plugins
 gh s -E -u tpope
 ```
-...do you know of more? Contribute 👓!
+...do you know of more 🤔? Contribute!
