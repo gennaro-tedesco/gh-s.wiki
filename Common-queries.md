@@ -3,13 +3,17 @@ A list of common use cases:
 ```
 # show all your repositories
 gh s -E -u @me
+
+# set the alias
+gh alias set mine 's -E -u @me'
+gh mine
 ```
 ```
 # most starred gh extensions
 gh s -E -t gh-extension
 ```
 ```
-# most famours go or rust frameworks
+# most famous go or rust frameworks
 gh s -E -l go -l rust
 ```
 ```
@@ -20,4 +24,4 @@ gh s -E -t plugin -t nvim -l lua
 # all of tpope plugins
 gh s -E -u tpope
 ```
-...do you know of more? Contribute!
+...do you know of more? Contribute 👓!
